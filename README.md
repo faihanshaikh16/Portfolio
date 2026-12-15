@@ -3,8 +3,8 @@
 **Ecommerce & marketplace manager · Pune, India**
 
 I run Amazon advertising, catalogue and operations, and I build the reporting that tells a team what to
-do next. I've spent nearly seven years on Amazon (IN, US, MX), Flipkart, Myntra, Nykaa, Meesho and more,
-for 10+ brands.
+do next. I've spent 7 years on Amazon (IN, US, MX), Flipkart, Myntra, Nykaa, Meesho and more,
+for 25+ brands.
 
 **Portfolio: [faihanshaikh16.github.io/Portfolio](https://faihanshaikh16.github.io/Portfolio/)**
 It covers seven Amazon.in problems, what I did about each one, and the number that moved.
